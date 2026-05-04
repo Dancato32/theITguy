@@ -1,0 +1,25 @@
+# Node
+node_modules/
+dist/
+dist-electron/
+.npm/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+env/
+.env
+.env.*
+!*.example
+
+# ARIA specific
+backend/memory.db
+backend/audit.log
+backend/downloads/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
